@@ -1,25 +1,38 @@
 <div align="center">
 
   <a href="https://houssamlasfar.engineer">
-    <img src="./assets/hero-banner.gif" width="100%" alt="Houssam Lasfar — Cybersecurity & AI Engineering | Founder of C0RE X" />
+    <img src="./assets/hero-banner.gif" width="100%" alt="Houssam Lasfar — Cybersecurity & Trustworthy AI Engineering | Founder of C0RE X" />
   </a>
 
   <br /><br />
 
   <a href="https://houssamlasfar.engineer">
-    <img src="https://img.shields.io/badge/Portfolio-houssamlasfar.engineer-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Houssam Lasfar Portfolio" />
+    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio — houssamlasfar.engineer" />
+  </a>
+  <a href="https://www.instagram.com/houssam.lasfar/">
+    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
   </a>
   <a href="https://c0rex.dev">
-    <img src="https://img.shields.io/badge/C0RE%20X-c0rex.dev-0066FF?style=for-the-badge&logo=shield&logoColor=FFFFFF" alt="C0RE X Official Website" />
+    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website — c0rex.dev" />
   </a>
   <a href="https://www.linkedin.com/company/c0rex/">
-    <img src="https://img.shields.io/badge/LinkedIn-C0RE%20X-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="C0RE X LinkedIn" />
+    <img src="./assets/social-c0rex-linkedin.svg" height="40" alt="C0RE X LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/c0re_x1/">
-    <img src="https://img.shields.io/badge/Instagram-%40c0re__x1-0B1120?style=for-the-badge&logo=instagram&logoColor=38BDF8" alt="C0RE X Instagram" />
+  <a href="https://www.instagram.com/c0rex.dev/">
+    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram — @c0rex.dev" />
   </a>
 
 </div>
+
+<br />
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+## About Me
+
+I am **Houssam Lasfar**, a **Cybersecurity & Trustworthy AI Engineering** student at **INNIA, Université Hassan Ier** in Morocco, software developer, and active CTF competitor.
+
+My work sits at the intersection of **offensive & defensive security**, **full-stack software engineering**, and **artificial intelligence**. Whether I am auditing Active Directory environments, building cryptographic and security utilities, designing IoT/AI platforms, or organizing CTF competitions through **C0RE X**, I care about shipping practical systems and building communities where technical curiosity turns into real capability.
 
 <br />
 
@@ -41,17 +54,7 @@
 - **Flagship Competitions:** Creator of **C0RE X ORIGINS**, an annual student Capture The Flag (CTF) competition, and **C0RE X LOGA-SPRINT**, an algorithmic problem-solving sprint.
 - **Global & Local Reach:** Serving as an official **HackTheBox Meetup Host** for Béni Mellal and connecting student builders with regional tech ecosystems.
 
-> Explore the community: [c0rex.dev](https://c0rex.dev) · [LinkedIn](https://www.linkedin.com/company/c0rex/) · [Instagram](https://www.instagram.com/c0re_x1/)
-
-<br />
-
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-## About Me
-
-I am **Houssam Lasfar**, a **Cybersecurity & AI Engineering** student at **INNIA, Université Hassan Ier** in Morocco, software developer, and active CTF competitor.
-
-My work sits at the intersection of **offensive & defensive security**, **full-stack software engineering**, and **artificial intelligence**. Whether I am auditing Active Directory environments, building cryptographic and security utilities, designing IoT/AI platforms, or organizing CTF competitions through **C0RE X**, I care about shipping practical systems and building communities where technical curiosity turns into real capability.
+> Explore the community: [c0rex.dev](https://c0rex.dev) · [LinkedIn](https://www.linkedin.com/company/c0rex/) · [Instagram (@c0rex.dev)](https://www.instagram.com/c0rex.dev/)
 
 <br />
 
@@ -185,19 +188,22 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
 <div align="center">
 
   <a href="https://houssamlasfar.engineer">
-    <img src="https://img.shields.io/badge/Website-houssamlasfar.engineer-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Personal Website" />
+    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio — houssamlasfar.engineer" />
   </a>
   <a href="https://github.com/HITMAN949">
-    <img src="https://img.shields.io/badge/GitHub-HITMAN949-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
+    <img src="./assets/social-github.svg" height="40" alt="GitHub — HITMAN949" />
+  </a>
+  <a href="https://www.instagram.com/houssam.lasfar/">
+    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
   </a>
   <a href="https://c0rex.dev">
-    <img src="https://img.shields.io/badge/C0RE%20X-c0rex.dev-0066FF?style=for-the-badge&logo=shield&logoColor=FFFFFF" alt="C0RE X Community" />
+    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website — c0rex.dev" />
   </a>
   <a href="https://www.linkedin.com/company/c0rex/">
-    <img src="https://img.shields.io/badge/C0RE%20X-LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="C0RE X LinkedIn" />
+    <img src="./assets/social-c0rex-linkedin.svg" height="40" alt="C0RE X LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/c0re_x1/">
-    <img src="https://img.shields.io/badge/C0RE%20X-Instagram-0B1120?style=for-the-badge&logo=instagram&logoColor=38BDF8" alt="C0RE X Instagram" />
+  <a href="https://www.instagram.com/c0rex.dev/">
+    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram — @c0rex.dev" />
   </a>
 
 </div>
