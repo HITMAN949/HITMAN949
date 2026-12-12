@@ -1,28 +1,28 @@
 <div align="center">
 
   <a href="https://houssamlasfar.engineer">
-    <img src="./assets/hero-banner.gif" width="100%" alt="Houssam Lasfar — Cybersecurity & Trustworthy AI Engineering | Founder of C0RE X" />
+    <img src="./assets/hero-banner.gif" width="100%" alt="Houssam Lasfar - Cybersecurity & Trustworthy AI Engineering | Founder of C0RE X" />
   </a>
 
   <br /><br />
 
   <a href="https://houssamlasfar.engineer">
-    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio — houssamlasfar.engineer" />
+    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio: houssamlasfar.engineer" />
   </a>
   <a href="https://www.linkedin.com/in/houssamlasfar/">
-    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn — Houssam Lasfar" />
+    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn: Houssam Lasfar" />
   </a>
   <a href="https://www.instagram.com/houssam.lasfar/">
-    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
+    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram: @houssam.lasfar" />
   </a>
   <a href="https://c0rex.dev">
-    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website — c0rex.dev" />
+    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website: c0rex.dev" />
   </a>
   <a href="https://www.linkedin.com/company/c0rex/">
     <img src="./assets/social-c0rex-linkedin.svg" height="40" alt="C0RE X LinkedIn" />
   </a>
   <a href="https://www.instagram.com/c0rex.dev/">
-    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram — @c0rex.dev" />
+    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram: @c0rex.dev" />
   </a>
 
 </div>
@@ -45,7 +45,7 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
 
 <div align="center">
   <a href="https://c0rex.dev">
-    <img src="./assets/c0rex-founder-card.svg" width="100%" alt="C0RE X — Student-Led Tech and Cybersecurity Community founded by Houssam Lasfar" />
+    <img src="./assets/c0rex-founder-card.svg" width="100%" alt="C0RE X: Student-Led Tech and Cybersecurity Community founded by Houssam Lasfar" />
   </a>
 </div>
 
@@ -67,9 +67,9 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
 
 | Current Practice & Applied Engineering | Research & Learning Trajectory |
 | :--- | :--- |
-| **Offensive Security & CTFs** — Active CTF competitor and challenge author (crypto, forensics, web, reverse engineering). | **SOC Operations & Defensive Engineering** — Threat detection, monitoring workflows, and incident response fundamentals. |
-| **Infrastructure & AD Auditing** — Building automated auditing and remediation tooling for Active Directory environments. | **AI Security & Trustworthy AI** — Studying adversarial robustness, model reliability, and secure AI system design. |
-| **Security & Full-Stack Tooling** — Developing web applications, CLI utilities, and backend APIs with Python, React, and Node.js. | **Applied IoT & AI Systems** — Architecting data-driven platforms for real-world domains such as smart water management. |
+| **Offensive Security & CTFs:** Active CTF competitor and challenge author (crypto, forensics, web, reverse engineering). | **SOC Operations & Defensive Engineering:** Threat detection, monitoring workflows, and incident response fundamentals. |
+| **Infrastructure & AD Auditing:** Building automated auditing and remediation tooling for Active Directory environments. | **AI Security & Trustworthy AI:** Studying adversarial robustness, model reliability, and secure AI system design. |
+| **Security & Full-Stack Tooling:** Developing web applications, CLI utilities, and backend APIs with Python, React, and Node.js. | **Applied IoT & AI Systems:** Architecting data-driven platforms for real-world domains such as smart water management. |
 
 <br />
 
@@ -120,8 +120,8 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
 </table>
 
 **Additional Projects:**
-- **[Leakless](https://houssamlasfar.engineer)** — IoT and AI platform for smart water management.
-- **[CV-Classification-Student-Mini-Project](https://github.com/HITMAN949/CV-Classification-Student-Mini-Project)** — Python-based mini-project for automated CV/resume classification.
+- **[Leakless](https://houssamlasfar.engineer):** IoT and AI platform for smart water management.
+- **[CV-Classification-Student-Mini-Project](https://github.com/HITMAN949/CV-Classification-Student-Mini-Project):** Python-based mini-project for automated CV/resume classification.
 
 <br />
 
@@ -201,25 +201,25 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
 <div align="center">
 
   <a href="https://houssamlasfar.engineer">
-    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio — houssamlasfar.engineer" />
+    <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio: houssamlasfar.engineer" />
   </a>
   <a href="https://github.com/HITMAN949">
-    <img src="./assets/social-github.svg" height="40" alt="GitHub — HITMAN949" />
+    <img src="./assets/social-github.svg" height="40" alt="GitHub: HITMAN949" />
   </a>
   <a href="https://www.linkedin.com/in/houssamlasfar/">
-    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn — Houssam Lasfar" />
+    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn: Houssam Lasfar" />
   </a>
   <a href="https://www.instagram.com/houssam.lasfar/">
-    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
+    <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram: @houssam.lasfar" />
   </a>
   <a href="https://c0rex.dev">
-    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website — c0rex.dev" />
+    <img src="./assets/social-c0rex-web.svg" height="40" alt="C0RE X Website: c0rex.dev" />
   </a>
   <a href="https://www.linkedin.com/company/c0rex/">
     <img src="./assets/social-c0rex-linkedin.svg" height="40" alt="C0RE X LinkedIn" />
   </a>
   <a href="https://www.instagram.com/c0rex.dev/">
-    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram — @c0rex.dev" />
+    <img src="./assets/social-c0rex-insta.svg" height="40" alt="C0RE X Instagram: @c0rex.dev" />
   </a>
 
 </div>
