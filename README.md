@@ -158,7 +158,9 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
   <img src="https://img.shields.io/badge/Linux-0B1120?style=for-the-badge&logo=linux&logoColor=38BDF8" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-0B1120?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git" />
   <img src="https://img.shields.io/badge/Active_Directory-0B1120?style=for-the-badge&logo=windows&logoColor=38BDF8" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/HackTheBox-0B1120?style=for-the-badge&logo=hackthebox&logoColor=38BDF8" alt="HackTheBox" />
+  <a href="https://profile.hackthebox.com/profile/019e9279-7e09-7163-b8ea-d4c3dce54d6c">
+    <img src="https://img.shields.io/badge/HackTheBox-0B1120?style=for-the-badge&logo=hackthebox&logoColor=38BDF8" alt="HackTheBox Profile" />
+  </a>
 
 </div>
 
