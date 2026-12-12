@@ -9,6 +9,9 @@
   <a href="https://houssamlasfar.engineer">
     <img src="./assets/social-portfolio.svg" height="40" alt="Portfolio — houssamlasfar.engineer" />
   </a>
+  <a href="https://www.linkedin.com/in/houssamlasfar/">
+    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn — Houssam Lasfar" />
+  </a>
   <a href="https://www.instagram.com/houssam.lasfar/">
     <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
   </a>
@@ -192,6 +195,9 @@ My work sits at the intersection of **offensive & defensive security**, **full-s
   </a>
   <a href="https://github.com/HITMAN949">
     <img src="./assets/social-github.svg" height="40" alt="GitHub — HITMAN949" />
+  </a>
+  <a href="https://www.linkedin.com/in/houssamlasfar/">
+    <img src="./assets/social-linkedin-personal.svg" height="40" alt="LinkedIn — Houssam Lasfar" />
   </a>
   <a href="https://www.instagram.com/houssam.lasfar/">
     <img src="./assets/social-insta-personal.svg" height="40" alt="Instagram — @houssam.lasfar" />
